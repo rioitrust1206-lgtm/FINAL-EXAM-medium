@@ -43,6 +43,10 @@ function read(n){
  $('experiment').textContent='试一试 · '+labels[m];$('experiment').href='#lab'+m
  $('prev').href='#p'+(n-1);$('prev').textContent='上一篇';$('prev').hidden=n<=3
  $('next').href=n===44?'#work':'#p'+(n+1);$('next').textContent=n===44?'作业目录':'下一篇'
+ if(n>=7&&n<=30){
+ const part=["6.4", "6.4", "6.4", "7.1", "7.2", "7.3", "7.4", "8.2", "8.4", "8.3", "8.5", "9.1", "9.2", "9.2", "9.3", "9.4", "10.1", "10.3", "10.3", "10.3", "10.1", "10.5", "10.4", "10.5"][n-7]
+ $('lesson').insertAdjacentHTML('afterbegin','<a class="jump" style="margin-bottom:14px" href="exercises.html#'+part+'">练习第 '+part+' 节课件习题</a>')
+ }
  if(n>=36&&n<=43){
  const h=['3-0-0','3-0-2','3-0-3','4-0-0','4-0-1','4-0-2','4-0-3','4-0-4'][n-36]
  $('lesson').insertAdjacentHTML('afterbegin','<a class="jump" style="margin-bottom:14px" href="#'+h+'">打开本题新版解析与评分点 →</a>')
